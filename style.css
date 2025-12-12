@@ -1,0 +1,58 @@
+/* Загальний вигляд сторінки */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.4;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+/* Елементи, по яких можна клікати (10-й і 11-й) */
+.clickable-target {
+    cursor: pointer;
+}
+
+/* Підсвітка для елемента, який змінюємо через getElementById */
+.highlight-by-id {
+    background-color: #0044cc;
+    color: #ffffff;
+}
+
+/* Підсвітка для елемента, який змінюємо через querySelector */
+.highlight-by-selector {
+    background-color: #00cc66;
+    color: #000000;
+}
+
+/* Маленькі позначки-«зірочки» біля цих елементів */
+.marker {
+    font-size: 0.8em;
+    margin-left: 6px;
+    color: #555555;
+}
+
+/* Зображення і кнопки (Завдання 2) */
+#image-block {
+    margin-top: 20px;
+}
+
+.city-image {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.image-controls {
+    margin-top: 10px;
+}
+
+.image-controls button {
+    margin-right: 8px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
